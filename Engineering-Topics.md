@@ -12,7 +12,7 @@ The event loop guarantees that code can be executed before a callback happens an
 
 ## How to think like a programmer
 
-After reading this article on freecodecamp.org, it became clear to me that I often solve problems the wrong way. This article provided me with a clear understanding of how to become a better problem-solver and shone some light on the bad habits I had already formed. This article helps to provide guidance on the steps one can take to break problems down and solve them, the right way. Take a look:
+After reading this article on [freecodecamp.org](https://www.freecodecamp.org/news/how-to-think-like-a-programmer-lessons-in-problem-solving-d1d8bf1de7d2/), it became clear to me that I often solve problems the wrong way. This article provided me with a clear understanding of how to become a better problem-solver and shone some light on the bad habits I had already formed. This article helps to provide guidance on the steps one can take to break problems down and solve them, the right way. Take a look:
 
 1. Don't write code immediately, take time to really understand the problem at hand.
 2. When ready to write code, don't try and solve the problem on the first iteration.
