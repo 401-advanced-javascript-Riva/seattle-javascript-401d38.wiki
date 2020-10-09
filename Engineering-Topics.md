@@ -8,7 +8,17 @@ The event queue in the model above has a FIRST IN FIRST OUT MODEL and holds all 
 
 The job of the event loop is to look at the Call Stack and the task queue. If the stack is empty, it looks at the queue and takes the first task/event from the queue and pushes it onto the stack. The event loop will **NOT** run until the stack is clear and only then will the callback function run. 
 
-The event loop guarantees that code can be executed before a callback happens and that a Promise won't execute its callback while other code is running. Why is this handy? This makes knowing the order in which the code will run predictable, so that's a win! There is much more to learn about the event loop and the rise of async programming. To learn more, click [here.](https://blog.sessionstack.com/how-javascript-works-event-loop-and-the-rise-of-async-programming-5-ways-to-better-coding-with-2f077c4438b5)
+The event loop guarantees that code can be executed before a callback happens and that a Promise won't execute its callback while other code is running. Why is this handy? This makes knowing the order in which the code will run predictable, so that's a win! 
+
+The event loop plays a special role when it comes to Node.js as it is what allows Node to make non-blocking I/O operations. You might be asking yourself, "What does non-blocking mean?". Fair question. Let's say that we need to read content from a file. Node will immediately start reading the file and does not wait for the other steps in the process to complete before it starts reading. Instead it registers a callback event in its memory, and starts doing other operations. Once the file reading is complete, Node remembers the callback it registered for this operation, so it calls that callback and prints the content of the file. 
+
+This approach is non-blocking, meaning that nothing else is blocking the execution cycle of the program and the server is free to do other operations. The more the time server is free the more incoming requests it can handle. According to Nodejs.org, 
+
+>"Blocking is when the execution of additional JavaScript in the Node.js process must wait until a non-JavaScript operation completes. >This happens because the event loop is unable to continue running JavaScript while a blocking operation is occurring. Blocking methods execute synchronously and non-blocking methods execute asynchronously."
+
+To learn more blocking vs non-blocking, visit [Nodejs.org](https://nodejs.org/en/docs/guides/blocking-vs-non-blocking/)
+
+There is much more to learn about the event loop and the rise of async programming. To learn more, click [here.](https://blog.sessionstack.com/how-javascript-works-event-loop-and-the-rise-of-async-programming-5-ways-to-better-coding-with-2f077c4438b5)
 
 ## How to think like a programmer
 
